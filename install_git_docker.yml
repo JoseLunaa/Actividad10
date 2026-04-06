@@ -5,7 +5,7 @@
   gather_facts: true
 
   vars:
-    github_token: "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"   # <-- reemplázalo por un token válido
+    github_token: ""   # <-- reemplázalo por un token válido
     docker_arch: "amd64"                # ajusta a "arm64" si aplica
 
   tasks:
